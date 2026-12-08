@@ -1,0 +1,8 @@
+.pio
+
+# Local copy, build output, and editor files
+/Autonomous_Rover/
+/.pio/
+/.vscode/
+__pycache__/
+*.pyc

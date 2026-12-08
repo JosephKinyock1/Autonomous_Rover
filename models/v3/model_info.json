@@ -1,0 +1,13 @@
+{
+  "labels": [
+    "FORWARD",
+    "LEFT",
+    "RIGHT"
+  ],
+  "input_width": 128,
+  "input_height": 96,
+  "crop_top_fraction": 0.2,
+  "channel_order": "BGR",
+  "pixel_scale": "0_to_1",
+  "model": "rover_cnn.onnx"
+}
